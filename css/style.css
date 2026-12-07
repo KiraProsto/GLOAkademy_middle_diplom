@@ -1682,3 +1682,14 @@ input.error {
     max-width: 576px;
   }
 }
+
+.header-modal .fancybox-inner,
+.services-modal .fancybox-inner {
+  width: min(580px, calc(100vw - 32px));
+  max-height: calc(100vh - 32px);
+  overflow-y: auto;
+}
+
+.overlay {
+  z-index: 9998;
+}
