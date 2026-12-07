@@ -3,6 +3,7 @@ import carousel from './modules/carousel.js';
 import countdown from './modules/countdown.js';
 import scrollToTop from './modules/scrollToTop.js';
 import calc from './modules/calc.js';
+import sendForms from './modules/sendForms.js';
 
 modal();
 
@@ -25,3 +26,4 @@ carousel({
 countdown('2027-01-01T00:00:00+03:00');
 scrollToTop();
 calc();
+sendForms(import.meta.env.VITE_FORM_URL);
