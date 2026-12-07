@@ -1666,7 +1666,25 @@ input.error {
   position: fixed;
   right: 25px;
   bottom: 25px;
+  z-index: 1000;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
   transform: rotate(90deg);
+}
+
+.smooth-scroll[hidden] {
+  display: none;
+}
+
+.smooth-scroll__img {
+  display: block;
+}
+
+.smooth-scroll:focus-visible {
+  outline: 2px solid #ffb336 !important;
+  outline-offset: 4px;
 }
 
 @media (min-width: 576px) {
