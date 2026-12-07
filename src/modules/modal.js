@@ -5,6 +5,15 @@ const modal = () => {
 
   if (!overlay || !headerModal || !servicesModal) return;
 
+  const certificateModal = document.querySelector('.certificate-modal');
+  const certificateImage = certificateModal?.querySelector(
+    '.certificate-modal__image',
+  );
+
+  certificateModal
+    ?.querySelector('.certificate-modal__close')
+    ?.addEventListener('click', () => certificateModal.close());
+
   const subjectInput = servicesModal.querySelector('input[name="subject"]');
   let activeModal = null;
 
@@ -17,6 +26,17 @@ const modal = () => {
   };
 
   document.addEventListener('click', (event) => {
+    const certificateLink = event.target.closest('a.sertificate-document');
+
+    if (certificateLink && certificateModal && certificateImage) {
+      event.preventDefault();
+      closeModal();
+
+      certificateImage.src = certificateLink.href;
+      certificateModal.showModal();
+      return;
+    }
+
     if (event.target.closest('.header-modal__close, .services-modal__close')) {
       closeModal();
       return;

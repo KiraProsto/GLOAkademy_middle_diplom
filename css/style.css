@@ -1786,3 +1786,42 @@ input.error {
     border-radius: 0 0 10px 10px;
   }
 }
+
+.certificate-modal {
+  max-width: calc(100vw - 32px);
+  padding: 12px;
+  border: 0;
+  border-radius: 8px;
+}
+
+.certificate-modal::backdrop {
+  background: rgba(0, 0, 0, 0.65);
+}
+
+.certificate-modal__image {
+  display: block;
+  max-width: 100%;
+  max-height: calc(100vh - 64px);
+  object-fit: contain;
+}
+
+.certificate-modal__close {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: #222;
+  color: #fff;
+  font-size: 26px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.certificate-modal__close:focus-visible {
+  outline: 2px solid #ffb336 !important;
+  outline-offset: 2px;
+}
