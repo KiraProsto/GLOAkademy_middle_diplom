@@ -1,6 +1,6 @@
 const sendForms = (endpoint) => {
   const forms = document.querySelectorAll(
-    'form[name="action-form"], form[name="action-form2"]',
+    'form[name="action-form"], form[name="action-form2"], .header-modal form, .services-modal form',
   );
   const calcTotal = document.querySelector('#calc-total');
 
