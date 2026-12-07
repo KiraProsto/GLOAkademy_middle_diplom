@@ -1,5 +1,6 @@
 import modal from './modules/modal.js';
 import carousel from './modules/carousel.js';
+import countdown from './modules/countdown.js';
 
 modal();
 
@@ -18,3 +19,5 @@ carousel({
   nextSelector: '.services__arrow--right',
   desktopCount: 2,
 });
+
+countdown('2027-01-01T00:00:00+03:00');
