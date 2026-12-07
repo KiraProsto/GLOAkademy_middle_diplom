@@ -4,7 +4,7 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link rel="icon" href="/favicon.ico" />
+    <link rel="icon" href="./favicon.ico"> />
     <link
       href="favicon.ico"
       rel="shortcut icon"
@@ -51,7 +51,7 @@
             <span class="icon-bar"></span>
             <span class="icon-bar"></span>
           </button>
-          <a class="navbar-brand nav-logo top" href="/">
+          <a class="navbar-brand nav-logo top" href="./index.html">
             <img src="images/logotype-fixed.jpg" alt="Профремонт" />
           </a>
         </div>
@@ -998,42 +998,7 @@
     </div>
 
     <div class="map-wrapper">
-      <script
-        src="http://api-maps.yandex.ru/2.1/?load=package.full&lang=ru-RU"
-        type="text/javascript"
-      ></script>
-      <div id="mapexMap" style="width: 100%; height: 420px"></div>
-      <script type="text/javascript">
-        ymaps.ready(function () {
-          var mapexMap = new ymaps.Map("mapexMap", {
-              center: [53.89063752803102, 27.52623526574704], // центр карты
-              zoom: 14, // масштаб
-              controls: ["zoomControl"],
-            }),
-            myPlacemark = new ymaps.Placemark(
-              [53.89063752803102, 27.52623526574704], // координаты маркера
-              {
-                iconContent: "",
-                balloonContentBody: "г. Минск, ул. Ваша улица, д. 22",
-                balloonContentHeader: "«Профремонт»",
-              }, // контент маркера
-              {
-                // Опции.
-                // Необходимо указать данный тип макета.
-                iconLayout: "default#image",
-                // Своё изображение иконки метки.
-                iconImageHref: "images/marker.png",
-                // Размеры метки.
-                iconImageSize: [30, 42],
-                // Смещение левого верхнего угла иконки относительно
-                // её "ножки" (точки привязки).
-                iconImageOffset: [-5, -38],
-              }
-            );
-          mapexMap.behaviors.disable("scrollZoom");
-          mapexMap.geoObjects.add(myPlacemark);
-        });
-      </script>
+      
     </div>
 
     <div id="footer" class="clearfix">
@@ -1279,6 +1244,6 @@
 		<img class="smooth-scroll__img" src="./images/prev_arrow.png" alt="smooth">
 	</div>
 
-
+  <script type="module" src="./src/index.js"></script>
   </body>
 </html>
