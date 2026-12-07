@@ -1843,3 +1843,40 @@ input.error {
   outline: 2px solid #ffb336 !important;
   outline-offset: 2px;
 }
+
+.reviews-loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 20px 0;
+}
+
+.reviews-loading::before {
+  content: '';
+  width: 22px;
+  height: 22px;
+  border: 3px solid #dce5e8;
+  border-top-color: #466a78;
+  border-radius: 50%;
+  animation: reviews-spin 0.8s linear infinite;
+}
+
+@keyframes reviews-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.review-avatar-placeholder {
+  display: grid;
+  place-items: center;
+  width: 72px;
+  max-width: 100%;
+  aspect-ratio: 1;
+  margin: 0 auto;
+  border-radius: 50%;
+  background: #466a78;
+  color: #fff;
+  font-size: 24px;
+}
